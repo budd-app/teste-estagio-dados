@@ -1,6 +1,6 @@
 # Teste técnico: estágio em Dados no budd
 
-Este teste tem duas partes. Na primeira, você constrói **o seu próprio modelo** para prever quem vai usar uma promoção. Na segunda, usa essas previsões para montar o **plano de promoções mais barato** que ainda cumpra uma meta.
+Este teste tem duas partes. Na primeira, você constrói **o seu próprio modelo** para prever quem vai usar uma promoção. Na segunda, usa essas previsões para montar o **plano de promoções mais barato** que ainda cumpra uma meta. Há ainda uma **Parte 3 bônus**, opcional, sobre trazer para o budd as vendas que hoje acontecem fora dele.
 
 > Todos os dados deste repositório são **fictícios**: foram gerados para o teste, no formato do sistema real. Nenhum cliente, bar ou valor é real.
 
@@ -67,6 +67,21 @@ custo esperado = Σ (chance de retirada × preço do produto)  +  R$ 1,00 × nú
 
 > Dica: a solução óbvia é mandar sempre o produto mais barato para quem tem mais chance. Confira se ela cumpre a meta nos 50 estabelecimentos. Os clientes são disputados por estabelecimentos vizinhos.
 
+## Parte 3 (bônus, opcional): trazer para o budd a venda que hoje acontece fora dele
+
+Os estabelecimentos usam o budd também para **registrar** vendas que o cliente paga direto a eles, na mesa ou no caixa, por Pix, cartão ou dinheiro. Essas vendas aparecem no sistema, mas **o budd não ganha nada com elas**. Só ganha quando o pagamento passa pelo app (saldo do budd) ou pelo site (ingresso).
+
+O arquivo `dados/vendas_mensais.csv` tem as vendas de cada estabelecimento, mês a mês, separadas por canal e forma de pagamento.
+
+Responda, com números:
+
+1. Hoje, **quanto do volume passa pelo budd** e quanto fica fora? Como isso varia entre os estabelecimentos e ao longo dos meses?
+2. **O que explica** um estabelecimento ter mais vendas pelo budd que outro? Cruze com os outros arquivos.
+3. As **promoções** do histórico parecem ajudar a trazer vendas para o budd? Explique como você separou o efeito delas de outras causas.
+4. Quais **10 estabelecimentos** você priorizaria para converter venda de fora em venda pelo budd, e por quê? Como você usaria o plano da Parte 2 para isso?
+
+Entregue as respostas no relatório (pode ter gráficos). O bônus **soma até 15 pontos** além da nota das Partes 1 e 2: responder bem a Parte 3 ajuda, e não responder não tira ponto.
+
 ## Os dados (`dados/`)
 
 | Arquivo | Linhas | O que tem |
@@ -76,6 +91,7 @@ custo esperado = Σ (chance de retirada × preço do produto)  +  R$ 1,00 × nú
 | `clientes.csv` | 485 | `cliente_id`, `bairro`, `latitude`/`longitude` (local habitual, arredondado), `faixa_etaria`, `dias_desde_cadastro`, `compras_90d`, `gasto_medio_centavos`, `categoria_favorita`, `notificacoes_ativas` |
 | `historico_promocoes.csv` | 5.600 | `promocao_id`, `mes`, `cliente_id`, `estabelecimento_id`, `produto_id`, `distancia_km`, `retirou` (1 = retirou) |
 | `pares_teste.csv` | 1.400 | Mesmas colunas, **sem** `retirou`: é o que você prevê |
+| `vendas_mensais.csv` | 1.972 | Parte 3: `mes`, `estabelecimento_id`, `canal` (`app_budd`, `site_budd` = pelo budd; `mesa`, `caixa` = fora do budd), `forma_pagamento` (`saldo_budd`, `pix_budd`, `pix_direto`, `cartao`, `dinheiro`), `pedidos`, `valor_centavos` |
 
 Valores em dinheiro estão em **centavos** (`1550` = R$ 15,50).
 
@@ -109,6 +125,7 @@ Ele confere o formato das previsões e todas as regras do plano, e mostra o cust
 | Plano válido e custo esperado, recalculado com as chances **verdadeiras** | 30% |
 | Previsibilidade: o quanto as suas previsões de clientes por estabelecimento acertam | 15% |
 | Clareza do código e do relatório (decisões, premissas, limitações) | 25% |
+| **Bônus**: Parte 3 | até +15 pontos |
 
 Um plano que só fecha a meta porque o modelo exagera as chances vai mal na avaliação com as chances verdadeiras: **calibração importa**.
 
