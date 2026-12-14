@@ -6,6 +6,8 @@ Este teste tem duas partes. Na primeira, você constrói **o seu próprio modelo
 
 ## Sobre o estágio
 
+**Modalidade: 100% remoto.**
+
 | Etapa | Duração | O que acontece |
 |---|---|---|
 | 1º período | 3 meses | Estágio **não remunerado** |
