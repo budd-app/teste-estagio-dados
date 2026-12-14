@@ -4,6 +4,15 @@ Este teste tem duas partes. Na primeira, você constrói **o seu próprio modelo
 
 > Todos os dados deste repositório são **fictícios**: foram gerados para o teste, no formato do sistema real. Nenhum cliente, bar ou valor é real.
 
+## Sobre o estágio
+
+| Etapa | Duração | O que acontece |
+|---|---|---|
+| 1º período | 3 meses | Estágio **remunerado** |
+| Avaliação | Ao fim do 1º período | Um teste para seguir no programa |
+| 2º período | Mais 3 meses | Estágio **remunerado** |
+| Após 6 meses | Ao fim do 2º período | O estagiário recebe uma **proposta de vesting** (participação no budd) |
+
 ## O contexto
 
 O **budd** é um app de bares, restaurantes e eventos. O cliente coloca saldo na carteira, compra pelo app e retira o pedido no balcão com um QR code.
