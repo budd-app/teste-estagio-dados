@@ -8,9 +8,9 @@ Este teste tem duas partes. Na primeira, você constrói **o seu próprio modelo
 
 | Etapa | Duração | O que acontece |
 |---|---|---|
-| 1º período | 3 meses | Estágio **remunerado** |
+| 1º período | 3 meses | Estágio **não remunerado** |
 | Avaliação | Ao fim do 1º período | Um teste para seguir no programa |
-| 2º período | Mais 3 meses | Estágio **remunerado** |
+| 2º período | Mais 3 meses | Estágio **não remunerado** |
 | Após 6 meses | Ao fim do 2º período | O estagiário recebe uma **proposta de vesting** (participação no budd) |
 
 ## O contexto
